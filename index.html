@@ -265,7 +265,7 @@
       <!-- SUBSCRIPTION -->
       <div class="sub-card">
         <div class="sub-card-head">🎟 Абонемент</div>
-        <div class="sub-row">Оплаченных уроков: <span>2</span></div>
+        <div class="sub-row">Оплаченных уроков: <span>1</span></div>
       </div>
 
       <!-- SCHEDULE -->
@@ -299,9 +299,48 @@
           <div class="lesson-tab" onclick="switchLessons('august', this)">Август</div>
           <div class="lesson-tab" onclick="switchLessons('september', this)">Сентябрь</div>
           <div class="lesson-tab" onclick="switchLessons('october', this)">Октябрь</div>
-          <div class="lesson-tab active" onclick="switchLessons('november', this)">Ноябрь</div>
+          <div class="lesson-tab" onclick="switchLessons('november', this)">Ноябрь</div>
+          <div class="lesson-tab active" onclick="switchLessons('december', this)">Декабрь</div>
         </div>
-        <div class="lesson-month active" id="lessons-november">
+        <div class="lesson-month active" id="lessons-december">
+        <div class="lesson-item">
+          <div class="lesson-item-head" onclick="toggleLesson(this)">
+            <div class="lesson-title">Dear Han: записка Феликса для кэт-ситтера (повторяем все правила)</div>
+            <div class="lesson-date-badge">3 декабря</div>
+            <div class="chevron">▼</div>
+          </div>
+          <div class="lesson-body">
+            <div class="lesson-section">
+              <div class="lesson-section-label">Что делали на уроке</div>
+              <ul class="topic-list">
+                <li>Записка Феликса «Dear Han» про котёнка Тоста: doesn’t have, is always, Put her sweater on, will meow, there is / there are, Chan’s dog</li>
+                <li>Переписка с Ханом: Тост ест пиццу, плачет в 2 часа ночи — выбрали правильные ответы (6/6 с первой попытки! 🎉)</li>
+                <li>Taboo: объясняли слова по-английски без запретных слов (fragile, whiskers, mushroom, be late)</li>
+                <li>Аудирование «Felix &amp; Han»: что происходит сейчас, что каждый день и что будет (We’re rehearsing… tonight)</li>
+                <li>Найди ошибку: It is black (без a), Toast usually wakes up (без is), I am on a plane</li>
+              </ul>
+            </div>
+            <div class="hw-block">
+              <div class="hw-block-title">✏️ Домашнее задание</div>
+              <div class="hw-item">
+                <div class="hw-status todo">!</div>
+                <div>
+                  <div class="hw-task">Сделать интерактивные задания и записать голосовые про Элис</div>
+                  <a class="hw-link" href="https://alinaparam.github.io/stasyahmw/toast-missing.html" target="_blank">📖 Открыть задания</a>
+                </div>
+              </div>
+              <div class="hw-item">
+                <div class="hw-status todo">!</div>
+                <div>
+                  <div class="hw-task">Повторить слова</div>
+                  <a class="hw-link" href="https://alinaparam.github.io/words/stasya/" target="_blank">📚 Открыть мои слова</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="lesson-month" id="lessons-november">
         <div class="lesson-item">
           <div class="lesson-item-head" onclick="toggleLesson(this)">
             <div class="lesson-title">Stray Kids: Do it! Don’t! Let’s… (повелительное наклонение)</div>
@@ -574,14 +613,14 @@
             <div class="hw-block">
               <div class="hw-block-title">✏️ Домашнее задание</div>
               <div class="hw-item">
-                <div class="hw-status todo">!</div>
+                <div class="hw-status done">&#10003;</div>
                 <div>
                   <div class="hw-task">Сделать интерактивные задания</div>
                   <a class="hw-link" href="https://alinaparam.github.io/stasyahmw/secret-santa.html" target="_blank">📖 Открыть задания</a>
                 </div>
               </div>
               <div class="hw-item">
-                <div class="hw-status todo">!</div>
+                <div class="hw-status done">&#10003;</div>
                 <div>
                   <div class="hw-task">Повторить слова</div>
                   <a class="hw-link" href="https://alinaparam.github.io/words/stasya/" target="_blank">📚 Открыть мои слова</a>
@@ -1673,7 +1712,8 @@
           <div class="month-tab" onclick="switchMonth('august', this)">Август</div>
           <div class="month-tab" onclick="switchMonth('september', this)">Сентябрь</div>
           <div class="month-tab" onclick="switchMonth('october', this)">Октябрь</div>
-          <div class="month-tab active" onclick="switchMonth('november', this)">Ноябрь</div>
+          <div class="month-tab" onclick="switchMonth('november', this)">Ноябрь</div>
+          <div class="month-tab active" onclick="switchMonth('december', this)">Декабрь</div>
         </div>
         <div class="month-stats" id="stats-july">
           <div class="stat-row">
@@ -1699,10 +1739,16 @@
             <div class="stat-box"><div class="sv">9/9</div><div class="sl">Домашек</div></div>
           </div>
         </div>
-        <div class="month-stats active" id="stats-november">
+        <div class="month-stats" id="stats-november">
           <div class="stat-row">
             <div class="stat-box"><div class="sv">7</div><div class="sl">Уроков</div></div>
-            <div class="stat-box"><div class="sv">6/6</div><div class="sl">Домашек</div></div>
+            <div class="stat-box"><div class="sv">7/7</div><div class="sl">Домашек</div></div>
+          </div>
+        </div>
+        <div class="month-stats active" id="stats-december">
+          <div class="stat-row">
+            <div class="stat-box"><div class="sv">1</div><div class="sl">Уроков</div></div>
+            <div class="stat-box"><div class="sv">0/0</div><div class="sl">Домашек</div></div>
           </div>
         </div>
       </div>
