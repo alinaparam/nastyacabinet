@@ -148,6 +148,8 @@
   .sched-day { font-size: 13.5px; font-weight: 700; color: var(--text); width: 110px; }
   .sched-time { font-size: 13.5px; color: var(--muted); font-weight: 600; }
   .sched-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--sage); flex-shrink: 0; }
+  .sched-sub { margin: 14px 0 2px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .sched-dot.reg { background: transparent; border: 2px solid var(--sage); width: 6px; height: 6px; }
 
   /* Lessons */
   .lesson-item { padding: 14px 0; border-bottom: 1px solid var(--border); }
@@ -270,16 +272,22 @@
 
       <!-- SCHEDULE -->
       <div class="sched-card">
-        <div class="sched-head">📅 Расписание</div>
+        <div class="sched-head">📅 Ближайший урок</div>
         <div class="sched-item">
           <div class="sched-dot"></div>
-          <div class="sched-day">Понедельник</div>
+          <div class="sched-day">9 декабря</div>
           <div class="sched-time">19:00</div>
         </div>
+        <div class="sched-sub">Обычное расписание</div>
         <div class="sched-item">
-          <div class="sched-dot"></div>
-          <div class="sched-day">Четверг</div>
-          <div class="sched-time">19:00</div>
+          <div class="sched-dot reg"></div>
+          <div class="sched-day reg">Понедельник</div>
+          <div class="sched-time reg">19:00</div>
+        </div>
+        <div class="sched-item">
+          <div class="sched-dot reg"></div>
+          <div class="sched-day reg">Четверг</div>
+          <div class="sched-time reg">19:00</div>
         </div>
       </div>
 
